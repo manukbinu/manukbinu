@@ -1,0 +1,26 @@
+{
+  "username": "manukbinu",
+  "name": "MANU",
+  "role": "AI-augmented full stack developer & project manager",
+  "location": "UAE",
+  "photo": { "left": 351, "top": 62, "size": 430, "outline": "450,300 448,230 438,150 470,105 545,78 610,90 660,135 688,205 680,265 668,285 672,300 658,345 642,345 630,390 632,420 720,465 828,515 841,560 841,615 281,615 281,560 297,515 400,465 480,420 482,390 462,335 450,320" },
+  "about": [
+    { "message": "building ERP, ESG compliance and risk management modules", "date": "today" },
+    { "message": "learning React Three Fiber and scroll-driven 3D web", "date": "this week" },
+    { "message": "shipped a 3D showroom site for Roadway Auto Maintenance", "date": "Jul 2026" },
+    { "message": "joined GitHub and started building in public", "date": "2024" }
+  ],
+  "stack": ["Angular", "TypeScript", "React", "HTML5", ".NET", "C#", "Node.js", "Strapi", "PostgreSQL", "MySQL", "SQL Server", "Python", "Claude", "Git", "GitHub", "Jira"],
+  "projects": [
+    { "name": "roadway-auto-maintenance", "url": "https://github.com/manukbinu/roadway-auto-maintenance", "description": "Cinematic site with a scroll-driven 3D showroom", "language": "JavaScript", "tags": ["React", "Three.js"] },
+    { "name": "wallet-system", "url": "https://github.com/manukbinu/wallet-system", "description": "Mini wallet: ASP.NET Core API and Angular app with JWT", "language": "C#", "tags": ["Angular", "PostgreSQL"] },
+    { "name": "manus-ultron", "url": "https://github.com/manukbinu/manus-ultron", "description": "Voice assistant with a one-click Windows installer", "language": "Python", "tags": ["AI", "voice"] },
+    { "name": "portfolio", "url": "https://github.com/manukbinu/portfolio", "description": "My personal portfolio site", "language": "SCSS", "tags": ["web"] }
+  ],
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/manukbinu" },
+    { "label": "LinkedIn", "url": "https://linkedin.com/in/manu-k-binu-613b081b9" },
+    { "label": "Portfolio", "url": "https://manukbinu.com" },
+    { "label": "Email", "url": "mailto:mail4manukbinu@gmail.com" }
+  ]
+}
