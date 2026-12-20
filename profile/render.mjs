@@ -274,7 +274,7 @@ const readme = [
   pic('streak', '100%', `Contribution streak: ${data.total} contributions in the last year`),
   pic('projects', '100%', 'Projects'),
   projectPics.join('\n'),
-  cfg.links.map(l => linked(l.url, pic('link-' + slug(l.label), '23%', l.label))).join('\n'),
+  cfg.links.map(l => linked(l.url, pic('link-' + slug(l.label), `${Math.min(23, Math.floor(96 / cfg.links.length))}%`, l.label))).join('\n'),
   pic('footer', '100%', 'git push origin main: everything up-to-date'),
 ].map(s => `<p align="center">\n${s}\n</p>`).join('\n\n') + '\n';
 await writeFile(here('../README.md'), readme);
